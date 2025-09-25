@@ -1,0 +1,30 @@
+{
+  "name": "shrish-finance-manager-bot",
+  "version": "1.0.0",
+  "description": "DeFi Vault Manager Bot for Shrish Finance",
+  "main": "manager-bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node manager-bot.js",
+    "dev": "node manager-bot.js"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0",
+    "dotenv": "^17.2.2",
+    "@uniswap/swap-router-contracts": "^4.0.0",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "defi",
+    "vault",
+    "ethereum",
+    "uniswap",
+    "aave",
+    "bot"
+  ],
+  "author": "Shrish Finance",
+  "license": "MIT"
+}

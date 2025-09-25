@@ -1,0 +1,14 @@
+# Railway Environment Variables Template
+# Copy these to your Railway project settings
+
+# Required Variables
+RPC_URL=https://eth-sepolia.g.alchemy.com/v2/jROdUKjJxmz2XYwNpS5Ik
+MANAGER_PK=your_manager_private_key_here
+VAULT_ADDRESS=0x3cd0145707C03316B48f8A254c494600c30ebf8d
+
+# Optional Variables
+DEBOUNCE_SECONDS=90
+POLL_RETRY_MS=5000
+NODE_ENV=production
+
+# Railway will automatically set PORT
